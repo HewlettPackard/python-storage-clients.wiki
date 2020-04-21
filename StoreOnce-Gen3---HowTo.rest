@@ -1,7 +1,7 @@
 
 StoreOnce Gen3 native filtering
 --------------------------------------------------------------------------
-Class StoreOnceG3 in planned version 0.10.1 (unstable) has a filtering feature support.
+Class StoreOnceG3 in planned version `v0.10.1 <https://github.com/HewlettPackard/python-storage-clients/releases/tag/v0.10.1>`_ (unstable) has a filtering feature support.
 Be careful - this version is under development. Use this version only for testing and development.
 
 
